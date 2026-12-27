@@ -1,4 +1,5 @@
 # RaspberryPiRadio
 Python code for running an internet radio over a Raspberry Pi Zero 2W
 This repo contains code for streaming radio stations through WiFi using a Raspberry Pi.  The setup is uses a PCM5122 I2S DAC purchased from Adafruit and a commercially available, low cost amplifier. The setup has inputs for two rotary encoders, one controls the volume and the other scrolls through available radio stations.  URLs for available streaming stations are stored on a TXT file which is read by the Python program. The setup also includes an lcd display (SSD1306) which requires use of the Adafruit library and runs in a virtual environment.  The display shows the call letters of the radio station and the current volume.  The setup also uses a toggle switch to begin and end streaming.  In the on position, the stream plays. When the toggle is off, the stream quits. The program is set up to run when the Pi is booted up.
+A fuller description of the hardware is available on [this web page](https://www.smokymtsci.com/wireless-stereo)
 <img width="2686" height="1245" alt="hardware2" src="https://github.com/user-attachments/assets/caa482fb-5d79-46c6-9c80-179b78489d9d" />
