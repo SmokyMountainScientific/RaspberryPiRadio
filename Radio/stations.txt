@@ -1,0 +1,11 @@
+#Radio station streaming urls
+WNCW
+https://wncw-live-a.edge.audiocdn.com/6286_56k.aac
+BPR
+https://live.amperwave.net/direct/wncpr-wcqshd2aac128-ibc4
+WXPN
+https://wxpn.xpn.org/xpnmp3hi
+WXPN2
+https://wxpn.xpn.org/xpn2mp3hi
+WTMD
+http://wtmd-ice.streamguys1.com/wtmd.mp3
